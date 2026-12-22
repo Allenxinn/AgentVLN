@@ -35,6 +35,7 @@
 
 
 ## News
+* **[2026.12.20]** We have open-sourced [OrbitVLN](https://allenxinn.github.io/OrbitVLN/), which is lighter and better than AgentVLN. The [code](https://github.com/AllenXinn/OrbitVLN), [dataset](https://huggingface.co/datasets/allenxinn/OrbitVLN-Dataset), and [models](https://huggingface.co/allenxinn/OrbitVLN-4B) have all been released.
 * **[2026.08.30]** We release the dataset generation tools and inference code. The documentation will be updated soon.
 * **[2026.08.18]** We release the training code, third-party skill library used for deployment and camera mount documentation.
 * **[2026.06.18]** AgentVLN is accepted by ECCV 2026!!!
